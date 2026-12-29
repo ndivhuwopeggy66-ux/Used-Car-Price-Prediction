@@ -8,15 +8,13 @@ st.set_page_config(
 
 st.title("🚗 Used Car Price Prediction")
 
-st.write("""
-Welcome to my Used Car Price Prediction application.
-
-This project uses machine learning to estimate
-the prices of used vehicles.
-""")
+st.write("Welcome to my machine learning project!")
 
 st.subheader("Project Overview")
 
-st.write("Developed using Python, Pandas and Scikit-learn.")
+st.write(
+    "This application uses machine learning "
+    "to predict used car prices."
+)
 
-st.success("Welcome! Your application is running.")
+st.success("Application running successfully!")
